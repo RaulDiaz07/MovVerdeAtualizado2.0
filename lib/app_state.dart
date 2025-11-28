@@ -122,6 +122,18 @@ class FFAppState extends ChangeNotifier {
   void insertAtIndexInImagelocais(int index, String value) {
     imagelocais.insert(index, value);
   }
+
+  LatLng? _osmCenter;
+  LatLng? get osmCenter => _osmCenter;
+  set osmCenter(LatLng? value) {
+    _osmCenter = value;
+  }
+
+  double _osmZoom = 14.0;
+  double get osmZoom => _osmZoom;
+  set osmZoom(double value) {
+    _osmZoom = value;
+  }
 }
 
 void _safeInit(Function() initializeField) {

@@ -1824,9 +1824,10 @@ class _AddmapWidgetState extends State<AddmapWidget> {
                                                   Colors.transparent,
                                               onTap: () async {
                                                 final selectedMedia =
-                                                    await selectMediaWithSourceBottomSheet(
-                                                  context: context,
-                                                  allowPhoto: true,
+                                                    await selectMedia(
+                                                  mediaSource:
+                                                      MediaSource.photoGallery,
+                                                  multiImage: false,
                                                 );
                                                 if (selectedMedia != null &&
                                                     selectedMedia.every((m) =>
@@ -1946,9 +1947,10 @@ class _AddmapWidgetState extends State<AddmapWidget> {
                                                   Colors.transparent,
                                               onTap: () async {
                                                 final selectedMedia =
-                                                    await selectMediaWithSourceBottomSheet(
-                                                  context: context,
-                                                  allowPhoto: true,
+                                                    await selectMedia(
+                                                  mediaSource:
+                                                      MediaSource.photoGallery,
+                                                  multiImage: false,
                                                 );
                                                 if (selectedMedia != null &&
                                                     selectedMedia.every((m) =>
@@ -2059,9 +2061,10 @@ class _AddmapWidgetState extends State<AddmapWidget> {
                                                   Colors.transparent,
                                               onTap: () async {
                                                 final selectedMedia =
-                                                    await selectMediaWithSourceBottomSheet(
-                                                  context: context,
-                                                  allowPhoto: true,
+                                                    await selectMedia(
+                                                  mediaSource:
+                                                      MediaSource.photoGallery,
+                                                  multiImage: false,
                                                 );
                                                 if (selectedMedia != null &&
                                                     selectedMedia.every((m) =>
@@ -2172,9 +2175,10 @@ class _AddmapWidgetState extends State<AddmapWidget> {
                                                   Colors.transparent,
                                               onTap: () async {
                                                 final selectedMedia =
-                                                    await selectMediaWithSourceBottomSheet(
-                                                  context: context,
-                                                  allowPhoto: true,
+                                                    await selectMedia(
+                                                  mediaSource:
+                                                      MediaSource.photoGallery,
+                                                  multiImage: false,
                                                 );
                                                 if (selectedMedia != null &&
                                                     selectedMedia.every((m) =>
@@ -2570,7 +2574,7 @@ class _AddmapWidgetState extends State<AddmapWidget> {
                                                   .showSnackBar(
                                                 SnackBar(
                                                   content: Text(
-                                                    'salvo com sucesso',
+                                                    'Salvo com sucesso',
                                                     style: TextStyle(
                                                       color:
                                                           FlutterFlowTheme.of(

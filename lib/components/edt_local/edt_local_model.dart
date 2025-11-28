@@ -156,22 +156,6 @@ class EdtLocalModel extends FlutterFlowModel<EdtLocalWidget> {
     return null;
   }
 
-  bool isDataUploading_uploadData11 = false;
-  FFUploadedFile uploadedLocalFile_uploadData11 =
-      FFUploadedFile(bytes: Uint8List.fromList([]), originalFilename: '');
-
-  bool isDataUploading_uploadData12 = false;
-  FFUploadedFile uploadedLocalFile_uploadData12 =
-      FFUploadedFile(bytes: Uint8List.fromList([]), originalFilename: '');
-
-  bool isDataUploading_uploadData13 = false;
-  FFUploadedFile uploadedLocalFile_uploadData13 =
-      FFUploadedFile(bytes: Uint8List.fromList([]), originalFilename: '');
-
-  bool isDataUploading_uploadData14 = false;
-  FFUploadedFile uploadedLocalFile_uploadData14 =
-      FFUploadedFile(bytes: Uint8List.fromList([]), originalFilename: '');
-
   // State field(s) for CheckboxGroup widget.
   FormFieldController<List<String>>? checkboxGroupValueController;
   List<String>? get checkboxGroupValues => checkboxGroupValueController?.value;

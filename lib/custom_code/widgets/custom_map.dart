@@ -331,9 +331,9 @@ class _CustomMapState extends State<CustomMap>
                   const SizedBox(height: 8),
                   Text("Aceita: ${local['materiais_aceitos'] ?? '---'}"),
 
-                  const SizedBox(height: 20),
+                  // 🔥 MODIFICAÇÃO AQUI
+                  const SizedBox(height: 5),
 
-                  /// 🔥 BOTÃO GERAR ROTA FECHA A ABA + MOSTRA A ROTA
                   SizedBox(
                     width: double.infinity,
                     child: ElevatedButton.icon(
@@ -361,7 +361,7 @@ class _CustomMapState extends State<CustomMap>
                           _routePoints = converted;
                         });
 
-                        _closeInfo(); // 🔥 FECHA A ABA
+                        _closeInfo();
                       },
                       icon: const Icon(Icons.route),
                       label: const Text("Gerar rota"),
